@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Movie Review System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>🎬 Movie Review System</header>
+
+  <div class="search-box">
+    <input type="text" id="searchInput" placeholder="Search movie...">
+    <button onclick="searchMovies()">Search</button>
+  </div>
+
+  <div id="movies" class="movie-container"></div>
+
+  <div class="pagination">
+    <button onclick="prevPage()">Prev</button>
+    <span id="pageNumber">1</span>
+    <button onclick="nextPage()">Next</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
